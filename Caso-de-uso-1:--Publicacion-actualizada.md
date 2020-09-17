@@ -15,4 +15,4 @@ A nivel territorial, la Constitución de 1978 divide la Administración pública
 La ciudadanía busca la oferta de empleo público de las distintas administraciones. El ámbito de la administración pública más cercano es el municipio. Por aquí es por donde la ciudadanía puede empezar a buscar oferta de empleo público. Pero hay otros niveles de la administración pública tales como cabildos insulares, diputaciones provinciales o forales o comunidades autónomas donde está ubicado el municipio, por lo que estas administraciones públicas también tendrán servicios de información actualizada de la oferta de empleo público propia y de su ámbito de actuación territorial a la que puede acceder la ciudadanía.
 
 ***
-Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/opencitydata/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
+Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
