@@ -14,4 +14,4 @@ El empleo público como indicador. Uno de los datos que economistas, periodistas
 Los perfiles indicados quieren recopilar información/datos de las entidades locales/regionales/autonómicas/estatales que realizan oferta de empleo público: qué tipo de plaza, para qué organismo, cuánta duración, de cara a realizar informes al respecto para artículos, noticias o informes.
 
 ***
-Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/opencitydata/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
+Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
