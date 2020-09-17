@@ -12,4 +12,4 @@ La búsqueda de empleo público es un servicio muy demandado. La administración
 Los visitantes de una página web de búsqueda de empleo generalista o de empleo público, los afiliados de un sindicato, los socios de una asociación determinada, los suscriptores de un boletín de alertas/noticias, los estudiantes de una academia de oposiciones o los registrados en una web o aplicación creada para tal fin pueden buscar, recibir o demandar información sobre la oferta de empleo público que realizan las distintas administraciones del estado y quienes prestan el servicio reutilizan/recopilan/filtran/redifunden los datos de la oferta de empleo público para cuyo servicio se presten.
 
 ***
-Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/opencitydata/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
+Si quieres modificar algo en este caso de uso toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
